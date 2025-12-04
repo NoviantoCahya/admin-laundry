@@ -1,0 +1,38 @@
+name: admin_laundry
+description: "Aplikasi Admin Laundry berbasis Flutter + Firebase"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 🔹 Icon iOS
+  cupertino_icons: ^1.0.8
+
+  # 🔹 Firebase dependencies (untuk login & database)
+  firebase_core: ^3.5.0
+  firebase_auth: ^5.3.2
+  cloud_firestore: ^5.4.4
+
+  # 🔹 Optional (kalau nanti kamu ingin tambah notifikasi / image)
+  firebase_messaging: ^15.1.0
+  firebase_storage: ^12.3.0
+
+  # 🔹 UI tambahan (opsional, untuk tampilan admin modern)
+  google_fonts: ^6.2.1
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+     - assets/logo.png
