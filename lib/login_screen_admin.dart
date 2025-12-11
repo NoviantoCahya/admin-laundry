@@ -156,7 +156,10 @@ class _LoginScreenAdminState extends State<LoginScreenAdmin> {
                       style: ElevatedButton.styleFrom(
                         minimumSize: const Size(double.infinity, 50),
                       ),
-                      child: const Text("Login Admin"),
+                      child: const Text(
+                        "Login Admin",
+                        style: TextStyle(color: Colors.blueAccent),
+                      ),
                     ),
               const SizedBox(height: 16),
               TextButton(
